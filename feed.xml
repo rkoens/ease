@@ -4,7 +4,23 @@
     <title>EU Documents RSS Feed</title>
     <link>https://raw.githubusercontent.com/rkoens/ease/main/feed.xml</link>
     <description>Latest documents from the EU Transparency Portal</description>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <item>
+      <title>Confirmatory Decision EASE 2025-6723_Anonymised.pdf</title>
+      <link>https://ec.europa.eu/transparency/documents-request/search/document-details/28164</link>
+      <description>
+        &lt;![CDATA[
+        &lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Confirmatory Decision EASE 2025-6723_Anonymised.pdf&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Date:&lt;/strong&gt; 2026-12-29&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; Confirmatory Decision EASE 2025-6723_Anonymised.pdf&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Type of disclosure:&lt;/strong&gt; FULL_ACCESS&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Disclosed by:&lt;/strong&gt; SG&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://ec.europa.eu/transparency/documents-request/search/document-details/28164"&gt;https://ec.europa.eu/transparency/documents-request/search/document-details/28164&lt;/a&gt;&lt;/p&gt;
+        ]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0000</pubDate>
+      <guid>28164</guid>
+      <category>FULL_ACCESS</category>
+    </item>
     <item>
       <title>Confirmatory Decision EASE 2025-6275_Anonymised.pdf</title>
       <link>https://ec.europa.eu/transparency/documents-request/search/document-details/28163</link>
@@ -3987,22 +4003,6 @@
         ]]&gt;</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
       <guid>25021</guid>
-      <category>PARTIAL</category>
-    </item>
-    <item>
-      <title>8.	Email from CAB approval to open Dialogue</title>
-      <link>https://ec.europa.eu/transparency/documents-request/search/document-details/621</link>
-      <description>
-        &lt;![CDATA[
-        &lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; 8.	Email from CAB approval to open Dialogue&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;Date:&lt;/strong&gt; 2026-11-27&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; 8.	Email from CAB approval to open Dialogue&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;Type of disclosure:&lt;/strong&gt; PARTIAL&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;Disclosed by:&lt;/strong&gt; SG&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href="https://ec.europa.eu/transparency/documents-request/search/document-details/621"&gt;https://ec.europa.eu/transparency/documents-request/search/document-details/621&lt;/a&gt;&lt;/p&gt;
-        ]]&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
-      <guid>621</guid>
       <category>PARTIAL</category>
     </item>
   </channel>
